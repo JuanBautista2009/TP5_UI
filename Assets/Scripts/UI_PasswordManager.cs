@@ -4,15 +4,18 @@ using UnityEngine;
 
 public class UI_PasswordManager : MonoBehaviour
 {
-    // Start is called before the first frame update
+    public GameObject txt_resultado;
+    public TextMeshProUGUI txtresultadocontratexto;
+    public TMP_InputField input_password;
+
     void Start()
     {
-        
+        txt_resultado.SetActive(false);
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        
+    public void validar(){
+        txt_resultado.SetActive(true);
+        txtresultadocontratexto.text=input_password.text;
     }
 }
