@@ -1,7 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using TMPro;
 public class UI_PasswordManager : MonoBehaviour
 {
     public GameObject txt_resultado;
@@ -13,9 +13,8 @@ public class UI_PasswordManager : MonoBehaviour
         txt_resultado.SetActive(false);
     }
 
-    // Update is called once per frame
     public void validar(){
         txt_resultado.SetActive(true);
-        txtresultadocontratexto.text=input_password.text;
+        txtresultadocontratexto.text = input_password.text;
     }
 }
